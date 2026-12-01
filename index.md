@@ -5,7 +5,8 @@ This site contains public privacy policies and support information for Warren Ro
 ## Apps
 
 - [Epic Blocks Privacy Policy](/epic-blocks/privacy-policy/)
-- [Epic Sudoku Privacy Policy](/epic-sudoku//privacy-policy/)
+- [Epic Sudoku Privacy Policy](/epic-sudoku/privacy-policy/)
+- [Epic Sudoku Privacy Policy](/warrenai/)
 
 ## Contact
 
