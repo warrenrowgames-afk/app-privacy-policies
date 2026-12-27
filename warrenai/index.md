@@ -1,7 +1,7 @@
 # Warren AI Privacy Policy
 
-**Effective date:** 17 December 2026<br>
-**Last updated:** 17 December 2026
+**Effective date:** 27 December 2026<br>
+**Last updated:** 27 December 2026
 
 **Developer:** Warren Row Creative<br>
 **Application:** Warren AI<br>
@@ -12,7 +12,7 @@
 - Warren AI runs AI models on your Android phone. Your chats are processed on the phone and are never sent to us or to a cloud AI service.
 - There is no account, no advertising, no analytics, no crash reporting and no tracking.
 - Offline is the default. The App goes online only to download a model or other file you choose, or to run a web search you have turned on.
-- Everything the App keeps stays on your phone. It is excluded from cloud backup and from transfer to a new phone.
+- What the App keeps stays on your phone. Its private storage is excluded from cloud backup and from transfer to a new phone. Pictures you make are saved to your gallery.
 - We, Warren Row Creative, do not receive your chats, files, recordings or pictures. The only information we receive is what you choose to send us by email.
 
 ## 2. Introduction
@@ -29,7 +29,7 @@ The App downloads AI models to your phone and runs them there. When you chat, as
 
 ## 4. Information kept on your phone
 
-The App stores the following in its private storage on your phone. We cannot see any of it.
+The App stores the following in its private storage on your phone, except pictures you make, which go to your gallery. We cannot see any of it.
 
 **Chats.** Your messages, the replies, chat titles and summaries, and the sources a web search found for a reply. Chats are encrypted with a key held in your phone's Android Keystore, so they cannot be read on another device. You can choose not to save chats, and you can delete any chat.
 
@@ -39,7 +39,9 @@ The App stores the following in its private storage on your phone. We cannot see
 
 **Voice notes and audio.** A voice note is recorded to a private file and transcribed on your phone. The recording is deleted once its text is ready, unless you choose to keep it. Audio files you share to the App are also transcribed on your phone.
 
-**Pictures and documents.** When you take a photo for the App to read, it uses your phone's own camera app; Warren AI does not have camera permission. Text in photos and documents is read on your phone. Pictures you generate stay on your phone unless you save or share them.
+**Pictures and documents.** Photos are read only when you choose them. Text in photos and documents is read on your phone.
+
+**Pictures you make.** Pictures made in Image mode are created on your phone and saved to your gallery, in Pictures/Warren. Other apps that can see your gallery can see them, and your gallery's own backup, such as Google Photos, may upload them if you have turned it on.
 
 **Content shared to the App.** Text, audio files and skill files you send to the App from another app (with the share sheet or the text-selection menu) are read from what you shared and processed on your phone.
 
@@ -69,7 +71,7 @@ Web search is off unless you turn it on for a chat, and it never runs in Offline
 - **Wikipedia** (Wikimedia Foundation), and
 - if you turn it on, a **SearXNG** server: either a public server run by a third party, or a server address you enter yourself.
 
-The search query is your message, trimmed to its first 200 characters. It is not rewritten by an AI model. The request also includes a language code and identifies the App by name and version. Nothing else from your chat, Memory or Your files is sent. The results are used on your phone to write the reply. We do not receive your searches. Wikipedia and SearXNG servers handle the requests under their own policies; public SearXNG servers are run by independent operators we do not control.
+The search query is your message, trimmed to its first 200 characters. It is not rewritten by an AI model. The request also includes a language code, and requests to Wikipedia identify the App by name and version. Nothing else from your chat, Memory or Your files is sent. The results are used on your phone to write the reply. We do not receive your searches. Wikipedia and SearXNG servers handle the requests under their own policies; public SearXNG servers are run by independent operators we do not control.
 
 ## 6. Information we receive
 
@@ -84,7 +86,7 @@ We use these emails only to reply, to look into the report, and to improve the A
 
 - **Dictation** uses only your phone's on-device speech recognizer. If your phone does not have one, dictation is not available.
 - **Voice mode** and **voice notes** use speech models that run inside the App on your phone.
-- **Reading replies aloud** uses the text-to-speech engine chosen in your phone's settings. That engine is a separate app made by another company (often Google or the phone maker), and its handling of the text is covered by its own privacy policy.
+- **Reading replies aloud** uses the voice you choose. The Kokoro and Supertonic voices run inside the App on your phone. If you choose your phone's own voice, the text goes to the text-to-speech engine set in your phone's settings. That engine is a separate app made by another company (often Google or the phone maker), and its handling of the text is covered by its own privacy policy.
 
 ## 8. Permissions
 
@@ -93,15 +95,18 @@ The App asks for only these Android permissions:
 - **Internet**: to download models and run web searches, as described above.
 - **Microphone**: for dictation, voice mode and voice notes. Asked for the first time you tap the microphone.
 - **Biometric**: for the optional App lock. Your phone confirms it is you (fingerprint, face, PIN, pattern or password); the App never receives your fingerprint, face or screen-lock data.
+- **Notifications**: to show the progress of a download. Asked for the first time you download something, on Android 13 and later.
+- **Background downloads**: to keep a download going, and the phone awake, after you leave the App. Android does not ask you about this.
+- **Set alarms**: only for Phone actions, a beta feature that is off by default. It opens your clock app with the alarm or timer filled in. Android does not ask you about this.
 
 The App has no camera, location, contacts or storage permission. Files are opened only when you pick them in Android's file picker. You can change permissions in your phone's settings.
 
 ## 9. Storage, backup and deletion
 
-- All App data stays in the App's private storage on your phone.
-- The App excludes all its data from Android cloud backup and from device-to-device transfer. Chats, Memory, Your files and settings are not copied to Google Drive or to a new phone.
+- App data stays in the App's private storage on your phone, except pictures you make, which are saved to your gallery, and anything you choose to save or share elsewhere.
+- The App excludes its private storage from Android cloud backup and from device-to-device transfer. Chats, Memory, Your files and settings are not copied to Google Drive or to a new phone.
 - You can delete chats, Memory items, Your files entries, voice notes and models inside the App.
-- Uninstalling the App, or clearing its storage in Android settings, deletes everything it stored.
+- Uninstalling the App, or clearing its storage in Android settings, deletes everything in its private storage. Pictures in your gallery stay until you delete them there.
 
 ## 10. Sharing
 
@@ -124,7 +129,7 @@ The App connects to, or works alongside, these services. Each has its own privac
 | searx.space | Fetching the public SearXNG server list | IP address |
 | Wikipedia (Wikimedia Foundation) | Web search | Search query, language, IP address |
 | SearXNG servers (public or your own) | Web search, if turned on | Search query, language, IP address |
-| Your phone's text-to-speech engine | Reading replies aloud | The text read aloud |
+| Your phone's text-to-speech engine | Reading replies aloud, if you choose your phone's own voice | The text read aloud |
 
 ## 12. Adult content and children
 
