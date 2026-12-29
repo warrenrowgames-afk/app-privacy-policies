@@ -1,7 +1,7 @@
 # Warren AI Privacy Policy
 
-**Effective date:** 27 December 2026<br>
-**Last updated:** 27 December 2026
+**Effective date:** 29 December 2026<br>
+**Last updated:** 29 December 2026
 
 **Developer:** Warren Row Creative<br>
 **Application:** Warren AI<br>
@@ -9,7 +9,7 @@
 
 ## 1. Summary
 
-- Warren AI runs AI models on your Android phone. Your chats are processed on the phone and are never sent to us or to a cloud AI service.
+- Warren AI runs AI models on your Android phone. Your chats are processed on the phone, and replies are never written by a cloud AI service. If you turn on web search for a chat, the start of each message you send there is used as a search query (section 5).
 - There is no account, no advertising, no analytics, no crash reporting and no tracking.
 - Offline is the default. The App goes online only to download a model or other file you choose, or to run a web search you have turned on.
 - What the App keeps stays on your phone. Its private storage is excluded from cloud backup and from transfer to a new phone. Pictures you make are saved to your gallery.
@@ -39,15 +39,25 @@ The App stores the following in its private storage on your phone, except pictur
 
 **Voice notes and audio.** A voice note is recorded to a private file and transcribed on your phone. The recording is deleted once its text is ready, unless you choose to keep it. Audio files you share to the App are also transcribed on your phone.
 
-**Pictures and documents.** Photos are read only when you choose them. Text in photos and documents is read on your phone.
+**Pictures and documents.** Text in photos and documents is read on your phone. In Translate you can choose a photo or take one with the App's camera. The camera runs only while its screen is open. A photo you take there is held in memory while you use it. It is not saved to your phone or your gallery, and it is not sent anywhere.
 
 **Pictures you make.** Pictures made in Image mode are created on your phone and saved to your gallery, in Pictures/Warren. Other apps that can see your gallery can see them, and your gallery's own backup, such as Google Photos, may upload them if you have turned it on.
 
 **Content shared to the App.** Text, audio files and skill files you send to the App from another app (with the share sheet or the text-selection menu) are read from what you shared and processed on your phone.
 
+**The Warren keyboard.** The keyboard is optional. You turn it on in Android's settings and can turn it off there at any time. It has no keys of its own: you switch to it to use an action, such as Rewrite or Reply, and then go back to your usual keyboard. It does not record what you type with your usual keyboard.
+
+**What the keyboard reads.** It reads the text box you are in when you tap an action, and again to check that a finished draft still fits it. It reads your clipboard only when you tap Reply or Paste chat. Android tells it which app you are in and what kind of text box it is. It does not read boxes that the other app marks as password, number or phone fields.
+
+**What the keyboard saves.** Messages that you add with Paste chat are saved in the App's Chats, with the name of the chat and of the app you are using. They can include messages that other people sent you. They are encrypted like your other chats, so you can carry on later. You can turn this off with "Save chats Warren reads", and you can delete a saved chat at any time. If you have chosen not to save chats, these are not saved either.
+
+**What the keyboard sends.** Nothing. The AI model runs on your phone. When you tap Insert or Replace, the draft goes into the text box of the app you are using, and that app handles it under its own privacy policy. The keyboard never presses send for you.
+
 **Settings and models.** Your preferences (for example the chosen model, response style or a custom search server address), downloaded models and other downloaded packs.
 
-**Device information.** The App checks things like available memory, storage and processor features to choose models that will run well. This stays on your phone.
+**Search service keys.** If you add your own key for Tavily or Brave Search, it is encrypted on your phone. It is sent only to the service it belongs to. You can remove it at any time in Settings, then Web search.
+
+**Device information.** The App checks things like available memory, storage and processor features to choose models that will run well. While you set up the Warren keyboard, it also checks which keyboards are turned on, so it can show you the right steps. This stays on your phone.
 
 ## 5. When the App uses the internet
 
@@ -68,10 +78,19 @@ Models and other files (such as text-recognition language data and the search ra
 
 Web search is off unless you turn it on for a chat, and it never runs in Offline mode. When it runs, the App sends a search query to:
 
-- **Wikipedia** (Wikimedia Foundation), and
-- if you turn it on, a **SearXNG** server: either a public server run by a third party, or a server address you enter yourself.
+- **Wikipedia** (Wikimedia Foundation);
+- if you turn it on, a **SearXNG** server: either a public server run by a third party, or a server address you enter yourself; and
+- if you choose one and add your own key, a search service: **Tavily** or **Brave Search**.
 
-The search query is your message, trimmed to its first 200 characters. It is not rewritten by an AI model. The request also includes a language code, and requests to Wikipedia identify the App by name and version. Nothing else from your chat, Memory or Your files is sent. The results are used on your phone to write the reply. We do not receive your searches. Wikipedia and SearXNG servers handle the requests under their own policies; public SearXNG servers are run by independent operators we do not control.
+These run at the same time, so one message can be sent to more than one of them.
+
+The search query is your message, trimmed to its first 200 characters. If your message is a follow-up question, such as "how old is he?", the App may add up to eight words from an earlier question that it already searched for in the same chat, so that the search makes sense. No AI model rewrites the query. Leave out anything you do not want to send. Nothing else from your chat, Memory or Your files is sent.
+
+With the query, Wikipedia and SearXNG servers receive a language code, and Brave Search receives your phone's language and country settings. Wikipedia also receives the App's name and version. Tavily and Brave Search receive your key.
+
+Your key belongs to your own account with Tavily or Brave, so that service can link your searches to your account. It may keep them, and handles them under its own terms and privacy policy, not ours. When you tap "Save and check" or "Check key", the App runs one search for the word "weather" to test the key.
+
+The results are used on your phone to write the reply. We do not receive your searches or your key. Wikipedia and SearXNG servers handle the requests under their own policies. Public SearXNG servers are run by independent operators we do not control.
 
 ## 6. Information we receive
 
@@ -94,18 +113,19 @@ The App asks for only these Android permissions:
 
 - **Internet**: to download models and run web searches, as described above.
 - **Microphone**: for dictation, voice mode and voice notes. Asked for the first time you tap the microphone.
+- **Camera**: to take a photo of text in Translate. Asked for the first time you open the camera there. If you say no, you can still choose a photo instead.
 - **Biometric**: for the optional App lock. Your phone confirms it is you (fingerprint, face, PIN, pattern or password); the App never receives your fingerprint, face or screen-lock data.
 - **Notifications**: to show the progress of a download. Asked for the first time you download something, on Android 13 and later.
 - **Background downloads**: to keep a download going, and the phone awake, after you leave the App. Android does not ask you about this.
 - **Set alarms**: only for Phone actions, a beta feature that is off by default. It opens your clock app with the alarm or timer filled in. Android does not ask you about this.
 
-The App has no camera, location, contacts or storage permission. Files are opened only when you pick them in Android's file picker. You can change permissions in your phone's settings.
+The App has no location, contacts or storage permission. Files are opened only when you pick them in Android's file picker. You can change permissions in your phone's settings.
 
 ## 9. Storage, backup and deletion
 
 - App data stays in the App's private storage on your phone, except pictures you make, which are saved to your gallery, and anything you choose to save or share elsewhere.
 - The App excludes its private storage from Android cloud backup and from device-to-device transfer. Chats, Memory, Your files and settings are not copied to Google Drive or to a new phone.
-- You can delete chats, Memory items, Your files entries, voice notes and models inside the App.
+- You can delete chats, Memory items, Your files entries, voice notes, search service keys and models inside the App.
 - Uninstalling the App, or clearing its storage in Android settings, deletes everything in its private storage. Pictures in your gallery stay until you delete them there.
 
 ## 10. Sharing
@@ -116,6 +136,7 @@ Information leaves your phone only when:
 
 - the App downloads a file or runs a web search (section 5);
 - you choose to share or export something, for example a reply, a picture or a file, using Android's share sheet. Where it goes is up to you;
+- you put a draft from the Warren keyboard into another app;
 - you email us (section 6).
 
 ## 11. Third-party services
@@ -129,6 +150,8 @@ The App connects to, or works alongside, these services. Each has its own privac
 | searx.space | Fetching the public SearXNG server list | IP address |
 | Wikipedia (Wikimedia Foundation) | Web search | Search query, language, IP address |
 | SearXNG servers (public or your own) | Web search, if turned on | Search query, language, IP address |
+| [Tavily](https://www.tavily.com/privacy) | Web search, if you choose it and add your key | Search query, your key, IP address |
+| [Brave Search API](https://api-dashboard.search.brave.com/documentation/resources/privacy-notice) | Web search, if you choose it and add your key | Search query, your key, language and country, IP address |
 | Your phone's text-to-speech engine | Reading replies aloud, if you choose your phone's own voice | The text read aloud |
 
 ## 12. Adult content and children
@@ -139,7 +162,7 @@ The App is not directed at children under 13. We do not knowingly collect inform
 
 ## 13. Security
 
-Chats, Memory and Your files are encrypted on your phone with a key held in the Android Keystore. Network connections use HTTPS. You can turn on App lock to require your phone's screen lock or biometrics to open the App. No system is perfectly secure, so please also keep a screen lock on your phone and keep Android up to date.
+Chats, Memory, Your files and search service keys are encrypted on your phone with a key held in the Android Keystore. Network connections use HTTPS. You can turn on App lock to require your phone's screen lock or biometrics to open the App. No system is perfectly secure, so please also keep a screen lock on your phone and keep Android up to date.
 
 ## 14. Your rights
 
